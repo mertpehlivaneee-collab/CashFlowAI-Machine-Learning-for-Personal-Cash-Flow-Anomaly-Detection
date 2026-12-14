@@ -77,6 +77,18 @@ class BacklogManifestTests(unittest.TestCase):
         self.assertIn("TO CONFIRM", contributions)
         self.assertIn("claim about historical contribution", readme)
         self.assertIn("student-authored", contributions)
+        self.assertIn(
+            "CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection",
+            readme,
+        )
+        self.assertNotIn(
+            "CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting",
+            readme,
+        )
+        self.assertIn(
+            "CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection",
+            self.manifest["repository"],
+        )
 
     def test_final_presentation_is_present_and_linked(self) -> None:
         presentation = (

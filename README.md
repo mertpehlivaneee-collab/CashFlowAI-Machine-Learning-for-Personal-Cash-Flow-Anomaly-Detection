@@ -8,7 +8,7 @@ human-review signal for the following week. It does not predict an exact euro
 amount, account balance, overdraft or credit risk.
 
 Current release:
-[CashFlowAI v2.0 - Personal Cash-Flow Anomaly Detection](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/releases/tag/v2.0-anomaly-detection)
+[CashFlowAI v2.0 - Personal Cash-Flow Anomaly Detection](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/releases/tag/v2.0-anomaly-detection)
 
 ## Team and assessment
 
@@ -32,8 +32,8 @@ before submission.
 - [Team roles and balanced allocation](docs/project_management/team_contributions.md)
 - [Kanban board and timeline](docs/project_management/final_delivery_board.md)
 - [Meeting-minutes template](docs/project_management/meeting_minutes/TEMPLATE.md)
-- [GitHub Issues](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/issues)
-- [GitHub Milestones](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/milestones)
+- [GitHub Issues](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues)
+- [GitHub Milestones](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/milestones)
 - [Threshold and human-review policy](docs/THRESHOLD_AND_REVIEW_POLICY.md)
 
 ## Annotated portfolio table of contents

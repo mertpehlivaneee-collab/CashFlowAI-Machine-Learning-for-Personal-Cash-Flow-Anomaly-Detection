@@ -108,8 +108,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "3c9cc219a9219ba3d289dec314cbcfb805906874b63a97cdb484e5d32296cd46",
-      "size_bytes": 7942
+      "sha256": "c33b64b105445e42cfbce217a005827a34f7e209fbdae2df59d93b333fdeb5d7",
+      "size_bytes": 7960
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -208,8 +208,8 @@
     },
     {
       "path": "docs/project_management/github_backlog.json",
-      "sha256": "a5649d6e68ed72a21f90468da6c16eb0d9ce28e44f80131fc9f3bc86daba7653",
-      "size_bytes": 16543
+      "sha256": "4c4621c44b808fa92af864712a79c2e64ee304b5cb2338753902a430c6327c1c",
+      "size_bytes": 16549
     },
     {
       "path": "docs/project_management/meeting_minutes/TEMPLATE.md",
@@ -248,11 +248,11 @@
     },
     {
       "path": "tests/test_project_management.py",
-      "sha256": "5e13ffe48b38d5a9e2418cc948f9c4a119fa218a10ed8ae51a62409c82a5e1ce",
-      "size_bytes": 3915
+      "sha256": "b472ea0f217a01b86e039fe55d61c7fa850c839a652466777ed2bda33e44cfc0",
+      "size_bytes": 4344
     }
   ],
   "package": "cashflowai-anomaly-update-20261214",
   "schema_version": "1.0",
-  "total_size_bytes": 9634933
+  "total_size_bytes": 9635386
 }

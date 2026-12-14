@@ -47,6 +47,7 @@ before submission.
 | [Automated tests](tests/) | Package integrity, model/schema, sample and UI checks | Shared technical review; final run: Mert |
 | [Analysis figures](docs/assets/figures/) | Model comparison, thresholds, curves and confusion matrix | Shared technical team evidence |
 | [Dashboard screenshots](docs/assets/screenshots/) | Captured views of all six application pages | Mekha (lead), Mert and Rahul (review) |
+| [Final presentation](docs/presentation/CashFlowAI_Final_Presentation.pptx) | Seventeen-slide anomaly-detection presentation with speaker notes | Mert, Rahul and Mekha |
 | [Final delivery work plan](docs/project_management/final_delivery_plan.md) | Balanced WBS, milestones and acceptance criteria | Mert, Rahul and Mekha |
 | [Academic delivery notes](docs/ACADEMIC_DELIVERY_NOTES.md) | Assessment boundary and human-action checklist | Team |
 
@@ -62,6 +63,7 @@ confirmed percentages before final submission.
 - [Analysis figures](docs/assets/figures/)
 - [Dashboard screenshots](docs/assets/screenshots/)
 - [Presentation context](docs/PRESENTATION_CONTEXT.md)
+- [Final presentation deck](docs/presentation/CashFlowAI_Final_Presentation.pptx)
 - [Academic delivery notes](docs/ACADEMIC_DELIVERY_NOTES.md)
 
 ## Research question

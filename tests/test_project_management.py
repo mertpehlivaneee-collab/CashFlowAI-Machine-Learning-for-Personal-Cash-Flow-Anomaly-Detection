@@ -78,6 +78,18 @@ class BacklogManifestTests(unittest.TestCase):
         self.assertIn("claim about historical contribution", readme)
         self.assertIn("student-authored", contributions)
 
+    def test_final_presentation_is_present_and_linked(self) -> None:
+        presentation = (
+            ROOT / "docs/presentation/CashFlowAI_Final_Presentation.pptx"
+        )
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertTrue(presentation.is_file())
+        self.assertGreater(presentation.stat().st_size, 500_000)
+        self.assertIn(
+            "docs/presentation/CashFlowAI_Final_Presentation.pptx",
+            readme,
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

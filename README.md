@@ -7,6 +7,9 @@ uses a customer's own recent behaviour as the reference point and produces a
 human-review signal for the following week. It does not predict an exact euro
 amount, account balance, overdraft or credit risk.
 
+Current release:
+[CashFlowAI v2.0 - Personal Cash-Flow Anomaly Detection](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/releases/tag/v2.0-anomaly-detection)
+
 ## Team and assessment
 
 - **Module:** Artificial Intelligence Group Project (`UFCE7W-18-M`), 2026-2027

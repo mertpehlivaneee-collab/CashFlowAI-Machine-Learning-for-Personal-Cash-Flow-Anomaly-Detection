@@ -45,10 +45,12 @@ false-alert volume and lower recall than the balanced-F1 threshold.
 
 - `01_Application/` - Streamlit dashboard
 - `02_Model/` - selected model, feature schema and sample batch input
-- `03_Results/` - metrics, threshold calibration, figures and predictions
+- `03_Results/` - model comparison, metrics, threshold calibration and feature importance
 - `02_Data/` - pseudonymized validation sample used by the dashboard
 - `06_Validation/` - package verification
 - `07_Reproduction/` - non-deep-learning benchmark and training code
+- `tests/` - package integrity and dashboard smoke tests
+- `requirements.txt` - pinned runtime dependencies
 
 The data are synthetic. The test period remains locked.
 

@@ -1,25 +1,23 @@
-# CashFlowAI v2.0 - Personal Cash-Flow Anomaly Detection
+# CashFlowAI v2.1 - Lean Personal Cash-Flow Anomaly Detection
 
-This is the final anomaly-detection release for the CashFlowAI primary
-repository. It supersedes the historical `v1.0-primary-final` forecasting
-release while preserving that earlier release and the repository history.
+Lean runnable release of the CashFlowAI personal cash-flow anomaly detection
+project. Presentation, report, screenshot, figure and portfolio-only files are
+excluded from this repository and release package.
 
 ## Included
 
-- Trained tuned LightGBM anomaly classifier
+- Tuned LightGBM anomaly classifier
 - 64-feature past-only schema
-- Dashboard-ready pseudonymized sample
-- Final later-validation metrics and threshold calibration
+- Bounded pseudonymized dashboard sample
+- Later-validation metrics and threshold calibration
 - Precision-first human-review policy
 - Six-page Streamlit dashboard
-- Automated package and project-governance tests
-- Reproduction code and package verification
-- Illustrated comprehensive report
-- Analysis figures and dashboard screenshots
-- Final 17-slide presentation with speaker notes
-- Balanced GitHub Issues, labels and milestones for assessment delivery
+- Package integrity and UI tests
+- Benchmark and final-model reproduction code
+- Package verification script
+- Pinned runtime dependencies
 
-## Headline evaluation
+## Evaluation
 
 - Later-validation rows: 800,000
 - ROC-AUC: 0.8342
@@ -29,19 +27,15 @@ release while preserving that earlier release and the repository history.
 - Review recall: 0.4812
 - Review-queue rate: 20.57%
 
-The anomaly is two-sided and compares a customer with their own recent normal
-band. It is not an account-balance forecast, financial-distress diagnosis or
-automatic decision system.
+## Excluded
 
-## Not included
-
-- Raw LabX transactions
-- Original archive
-- Real customer identifiers
+- Raw LabX data and archives
+- Original customer identifiers
+- Reports, slides, screenshots and figures
+- Project-management and assessment-only documentation
 - Chronological test outcomes
 
 ## Status
 
-Final validation, UI, tests, report, presentation and portfolio workflow are
-complete. The chronological test period remains locked. Unattended production
-use is not approved.
+Runnable prototype and tests are complete. The chronological test period
+remains locked. Unattended production use is not approved.

@@ -1,20 +1,10 @@
 {
-  "file_count": 50,
+  "file_count": 24,
   "files": [
     {
       "path": ".gitattributes",
       "sha256": "ac316b40a01d86e12ea32423a770241493a95ba6b9c1974eea918101770b557e",
       "size_bytes": 264
-    },
-    {
-      "path": ".github/ISSUE_TEMPLATE/task.yml",
-      "sha256": "1cb547ad49f23db689c59d6d2699ee07f4ef2099d0bc4d3124f954f34ef4232a",
-      "size_bytes": 1387
-    },
-    {
-      "path": ".github/pull_request_template.md",
-      "sha256": "1ed8327b864d5266178ce4c0fa8a5268e12e4c57b6e1ea272135ac3f7ba7ec77",
-      "size_bytes": 614
     },
     {
       "path": ".gitignore",
@@ -108,128 +98,18 @@
     },
     {
       "path": "README.md",
-      "sha256": "c33b64b105445e42cfbce217a005827a34f7e209fbdae2df59d93b333fdeb5d7",
-      "size_bytes": 7960
+      "sha256": "6c4276d997c57476a1b47b51078ce9c26d34d467724fd8732b08e101c49c64b8",
+      "size_bytes": 3342
     },
     {
       "path": "RELEASE_NOTES.md",
-      "sha256": "841be2c258bb7ecefbdffc74676b9257c70272ae1bcde62733520c32aa0f87bc",
-      "size_bytes": 1524
+      "sha256": "dbb25b9ac43dee8215371000c2e4041fdb2449b1daa08f42d6d0b3d48f742f34",
+      "size_bytes": 1197
     },
     {
       "path": "START_HERE.md",
-      "sha256": "e57568956bb46cf9f8888c1e0fb071a1c3a40c7280994734e798f19168917f1b",
-      "size_bytes": 1661
-    },
-    {
-      "path": "docs/ACADEMIC_DELIVERY_NOTES.md",
-      "sha256": "aaa4545047aed419f13b2f545dfd80ca2d8f62a67195e34083133d1051fffa95",
-      "size_bytes": 2213
-    },
-    {
-      "path": "docs/PRESENTATION_CONTEXT.md",
-      "sha256": "7d1f9b8d36b64480f7c13721fb38bdf789dbdf44b6403322ab4a02cfe7947174",
-      "size_bytes": 2065
-    },
-    {
-      "path": "docs/THRESHOLD_AND_REVIEW_POLICY.md",
-      "sha256": "3fc00eb579f9cad6970fb2929f57e44e8a8b3ae50de5780cb6caca9730045b25",
-      "size_bytes": 3748
-    },
-    {
-      "path": "docs/assets/figures/feature_importance.png",
-      "sha256": "17106d0bb5f233c9b1a80e0a1c5c7fcdc6540303fe485218f54c07b3086b6896",
-      "size_bytes": 71644
-    },
-    {
-      "path": "docs/assets/figures/model_comparison.png",
-      "sha256": "e3b6ed8f471a9f9de8def016d5d8c1de7388090b192b03d61060bf968fd999b2",
-      "size_bytes": 36710
-    },
-    {
-      "path": "docs/assets/figures/operating_confusion_matrix.png",
-      "sha256": "a9453846b5acf331200032dd2069286f3e905045c63fbbf6a3d8f4b4569994d5",
-      "size_bytes": 38491
-    },
-    {
-      "path": "docs/assets/figures/operating_policies.png",
-      "sha256": "73ba1f61b8ed8d5ba1207da8572172708b8a9f67d571d7dab5f4b69a045f11d1",
-      "size_bytes": 36747
-    },
-    {
-      "path": "docs/assets/figures/roc_precision_recall.png",
-      "sha256": "9600da092d6654bcb8c5e53e3c12f5c06e22eed76a9fb7885ec52fb03e2d3c1a",
-      "size_bytes": 97908
-    },
-    {
-      "path": "docs/assets/screenshots/batch_scoring.png",
-      "sha256": "b2f3161d84f0fdf1f3fa2afd2bfce073b5c21d904107ce3cf67793ca523dc6f1",
-      "size_bytes": 85027
-    },
-    {
-      "path": "docs/assets/screenshots/customer_explorer.png",
-      "sha256": "9be135031cfa0374de58b4d50195305630c652847ecfe61b888b9713ab2879e1",
-      "size_bytes": 129759
-    },
-    {
-      "path": "docs/assets/screenshots/methodology.png",
-      "sha256": "49d88fdd211ff8c2186ed9c2d90d2cdf00054adcf21b2c442dd5024550b2079b",
-      "size_bytes": 146045
-    },
-    {
-      "path": "docs/assets/screenshots/model_performance.png",
-      "sha256": "2bdf1f5d839e5895c2244d2dcc2bc1931df59b2899df34e22f0ab40d35544a07",
-      "size_bytes": 126806
-    },
-    {
-      "path": "docs/assets/screenshots/overview.png",
-      "sha256": "63682bd89f38110aae580fd2006e332544654f9900c3b5aa6c526daaf0d456e4",
-      "size_bytes": 208832
-    },
-    {
-      "path": "docs/assets/screenshots/risk_queue.png",
-      "sha256": "1dd01b2ca812d673e89334487e45d484b4a0216b35c86fca4637025eadacdbd4",
-      "size_bytes": 118269
-    },
-    {
-      "path": "docs/presentation/CashFlowAI_Final_Presentation.pptx",
-      "sha256": "e7a9a7aa78735e74f4046afbaf32e7bd83204dec36c926a28b0433a13d35b39f",
-      "size_bytes": 951673
-    },
-    {
-      "path": "docs/project_management/final_delivery_board.md",
-      "sha256": "24845d874a38b886e5b6f04cb56cb82cf2d25925ddaeb180579ca1dcaefdbd4d",
-      "size_bytes": 2290
-    },
-    {
-      "path": "docs/project_management/final_delivery_plan.md",
-      "sha256": "e0c62d69907636e1349cbea39da293d40aa60af211d40f30f4a986a99d6e7b9c",
-      "size_bytes": 5027
-    },
-    {
-      "path": "docs/project_management/github_backlog.json",
-      "sha256": "4c4621c44b808fa92af864712a79c2e64ee304b5cb2338753902a430c6327c1c",
-      "size_bytes": 16549
-    },
-    {
-      "path": "docs/project_management/meeting_minutes/TEMPLATE.md",
-      "sha256": "e82f45d53ceef59deb66fc20342ef24f42af3806505b4f728e24f291bb1ac278",
-      "size_bytes": 786
-    },
-    {
-      "path": "docs/project_management/team_contributions.md",
-      "sha256": "acfc023c96c51480ee337798a57fc542a9dbc4ad83f7bc9aeac0b92b953e6d86",
-      "size_bytes": 3053
-    },
-    {
-      "path": "docs/report/CashFlowAI_Anomaly_Comprehensive_Report.md",
-      "sha256": "f639c013e5cc9db90f0e14db5c45bc1d23188359f165b2316cda5fab040d7fc8",
-      "size_bytes": 7362
-    },
-    {
-      "path": "docs/report/CashFlowAI_Anomaly_Comprehensive_Report.pdf",
-      "sha256": "84e71d635bb3aa09c3149a09274c322a5035ba936f49f08b03b7bc2a625beabf",
-      "size_bytes": 1052969
+      "sha256": "85aac7ccd8f2fd69edab4181de0b332adb4e40a5cc7cb2faaea4717c74592926",
+      "size_bytes": 1785
     },
     {
       "path": "requirements.txt",
@@ -237,22 +117,12 @@
       "size_bytes": 176
     },
     {
-      "path": "scripts/setup_github_backlog.py",
-      "sha256": "816f7163a190ea1da3967988af7ee016f2403fa4b2da983781b4cda5d9c9bac2",
-      "size_bytes": 6938
-    },
-    {
       "path": "tests/test_package.py",
       "sha256": "7ada8af7b45cf4fe258a05bdd8f1a665fd86c1242f3e2a7d12408cde2eb68e16",
       "size_bytes": 3923
-    },
-    {
-      "path": "tests/test_project_management.py",
-      "sha256": "b472ea0f217a01b86e039fe55d61c7fa850c839a652466777ed2bda33e44cfc0",
-      "size_bytes": 4344
     }
   ],
   "package": "cashflowai-anomaly-update-20261214",
   "schema_version": "1.0",
-  "total_size_bytes": 9635386
+  "total_size_bytes": 6473309
 }

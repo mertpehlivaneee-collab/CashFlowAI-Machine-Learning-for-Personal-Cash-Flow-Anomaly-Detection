@@ -1,0 +1,9 @@
+* text=auto
+
+# LightGBM's text model is a binary-sensitive artefact. Git line-ending
+# conversion corrupts it, so the exact bytes must be preserved on every platform.
+02_Model/lgbm_anomaly.txt -text
+
+*.parquet binary
+*.pdf binary
+*.png binary

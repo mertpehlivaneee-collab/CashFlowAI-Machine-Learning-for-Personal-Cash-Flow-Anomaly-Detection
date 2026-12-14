@@ -7,6 +7,54 @@ uses a customer's own recent behaviour as the reference point and produces a
 human-review signal for the following week. It does not predict an exact euro
 amount, account balance, overdraft or credit risk.
 
+## Team and assessment
+
+- **Module:** Artificial Intelligence Group Project (`UFCE7W-18-M`), 2026-2027
+- **Team number:** `TEAM_NUMBER_TO_CONFIRM` (confirm in Moodle; not present in the supplied documents)
+- **Mert Pehlivan** (`@mertpehlivaneee-collab`): data engineering, quality and portfolio governance
+- **Rahul Ravi** (`@RahulRavi024`): forecasting, evaluation and model assurance
+- **Mekha Molly Raju** (GitHub handle to confirm): dashboard, integration and presentation readiness
+
+The updated proposal assigns workstream leads, while all three members remain
+responsible for review, responsible use and presentation. The final-delivery
+plan allocates five equally weighted tasks to each member: **20 planned points
+per person (33.3% each)**. This is a forward-looking delivery allocation, not a
+claim about historical contribution. Actual contribution percentages for
+shared artefacts and the Moodle team number must be confirmed by the team
+before submission.
+
+## Project management and process evidence
+
+- [Final delivery plan](docs/project_management/final_delivery_plan.md)
+- [Team roles and balanced allocation](docs/project_management/team_contributions.md)
+- [Kanban board and timeline](docs/project_management/final_delivery_board.md)
+- [Meeting-minutes template](docs/project_management/meeting_minutes/TEMPLATE.md)
+- [GitHub Issues](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/issues)
+- [GitHub Milestones](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting/milestones)
+- [Threshold and human-review policy](docs/THRESHOLD_AND_REVIEW_POLICY.md)
+
+## Annotated portfolio table of contents
+
+| Artefact | Short description | Contributors / recorded ownership |
+| --- | --- | --- |
+| [README](README.md) | Portfolio home, scope, team and assessment map | Team; final check: Mert |
+| [Comprehensive report](docs/report/CashFlowAI_Anomaly_Comprehensive_Report.pdf) | Illustrated technical report, results and limitations | Shared technical team evidence; final editorial check: Mekha |
+| [Dashboard application](01_Application/app.py) | Six-page Streamlit anomaly-review prototype | Mekha (integration lead), Mert (technical handoff), Rahul (model-output review) |
+| [Model and feature schema](02_Model/) | Tuned LightGBM model and 64-feature past-only contract | Rahul (evaluation lead), Mert (data contract), Mekha (dashboard integration) |
+| [Results and threshold calibration](03_Results/) | Model comparison, final metrics, thresholds and feature importance | Rahul (lead), Mert (data review), Mekha (integration review) |
+| [Pseudonymized validation sample](02_Data/README.md) | Bounded 40,000-row dashboard sample; raw data excluded | Mert (data lead), Rahul (quality review) |
+| [Reproduction scripts](07_Reproduction/) | Benchmark and final-model reproduction evidence | Rahul (lead), Mert (data/input review), Mekha (reproducibility review) |
+| [Automated tests](tests/) | Package integrity, model/schema, sample and UI checks | Shared technical review; final run: Mert |
+| [Analysis figures](docs/assets/figures/) | Model comparison, thresholds, curves and confusion matrix | Shared technical team evidence |
+| [Dashboard screenshots](docs/assets/screenshots/) | Captured views of all six application pages | Mekha (lead), Mert and Rahul (review) |
+| [Final delivery work plan](docs/project_management/final_delivery_plan.md) | Balanced WBS, milestones and acceptance criteria | Mert, Rahul and Mekha |
+| [Academic delivery notes](docs/ACADEMIC_DELIVERY_NOTES.md) | Assessment boundary and human-action checklist | Team |
+
+The assessment specification asks for percentage splits for shared artefacts.
+The table intentionally records verified leads and shared responsibility without
+inventing historical shares. The team must replace the ownership caveat with
+confirmed percentages before final submission.
+
 ## Academic and technical documentation
 
 - [Illustrated comprehensive report](docs/report/CashFlowAI_Anomaly_Comprehensive_Report.pdf)

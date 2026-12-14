@@ -1,0 +1,52 @@
+name: Final delivery task
+description: Plan evidence or review work for the assessed deliverables
+title: "[PM-XX] "
+labels:
+  - status:ready
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for real assessed-delivery work. Do not invent meetings,
+        contributions or completed evidence.
+  - type: input
+    id: owner
+    attributes:
+      label: Planned owner
+      placeholder: Mert / Rahul / Mekha
+    validations:
+      required: true
+  - type: dropdown
+    id: assessment
+    attributes:
+      label: Assessment component
+      options:
+        - Project portfolio (50%)
+        - Reflective report (10%)
+        - Presentation and viva (30%)
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What artefact or decision will this issue produce?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] Evidence exists
+        - [ ] Tests or link checks pass
+        - [ ] A second teammate reviews the work
+    validations:
+      required: true
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Evidence integrity
+      options:
+        - label: This task records real work and does not invent contributions or meetings.
+          required: true

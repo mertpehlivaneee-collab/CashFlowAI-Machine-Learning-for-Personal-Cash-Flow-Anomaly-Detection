@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "repository": "mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Forecasting",
+  "labels": [
+    {
+      "name": "owner:mert",
+      "color": "1F6FEB",
+      "description": "Planned owner: Mert Pehlivan"
+    },
+    {
+      "name": "owner:rahul",
+      "color": "0E8A16",
+      "description": "Planned owner: Rahul Ravi"
+    },
+    {
+      "name": "owner:mekha",
+      "color": "6F42C1",
+      "description": "Planned owner: Mekha Molly Raju"
+    },
+    {
+      "name": "assessment:portfolio",
+      "color": "0052CC",
+      "description": "Evidence for the project portfolio (50%)"
+    },
+    {
+      "name": "assessment:reflection",
+      "color": "5319E7",
+      "description": "Individual reflective report (10%)"
+    },
+    {
+      "name": "assessment:presentation",
+      "color": "D93F0B",
+      "description": "Presentation and viva readiness (30%)"
+    },
+    {
+      "name": "type:documentation",
+      "color": "0075CA",
+      "description": "Documentation or editorial work"
+    },
+    {
+      "name": "type:verification",
+      "color": "1D76DB",
+      "description": "Reproducibility, integrity or acceptance verification"
+    },
+    {
+      "name": "type:evidence",
+      "color": "FBCA04",
+      "description": "Process evidence or decision record"
+    },
+    {
+      "name": "type:review",
+      "color": "C2E0C6",
+      "description": "Review, explanation or rehearsal"
+    },
+    {
+      "name": "priority:high",
+      "color": "B60205",
+      "description": "Required for the next assessment deadline"
+    },
+    {
+      "name": "status:ready",
+      "color": "0E8A16",
+      "description": "Ready for the planned owner to start"
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Portfolio - 15 Dec 2026",
+      "description": "Public project portfolio (50%). Complete technical evidence, team metadata and real process records.",
+      "due_on": "2026-12-15T23:59:59Z"
+    },
+    {
+      "title": "Reflective report - 27 Dec 2026",
+      "description": "Individual reflective report (10%), maximum 500 words, student-authored.",
+      "due_on": "2026-12-27T23:59:59Z"
+    },
+    {
+      "title": "Presentation and viva - date to confirm",
+      "description": "Presentation and viva readiness (30%). The supplied specification shows 5-Jan-2026 under academic year 2026-2027; confirm the date.",
+      "due_on": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "PM-01",
+      "title": "[PM-01] Confirm team metadata and finalize portfolio homepage",
+      "owner": "mert",
+      "owner_display": "Mert Pehlivan",
+      "assignee": "mertpehlivaneee-collab",
+      "labels": [
+        "owner:mert",
+        "assessment:portfolio",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Make the public repository homepage satisfy the assessment requirement for team identity, project description, contributors and an annotated table of contents.",
+      "acceptance": [
+        "Replace TEAM_NUMBER_TO_CONFIRM with the real Moodle team number.",
+        "Confirm Mekha's GitHub username and repository access.",
+        "Verify member names, handles, project title and description.",
+        "Verify every annotated table-of-contents link resolves.",
+        "Obtain review from another team member before closing."
+      ]
+    },
+    {
+      "id": "PM-02",
+      "title": "[PM-02] Freeze threshold, metrics and limitations narrative",
+      "owner": "rahul",
+      "owner_display": "Rahul Ravi",
+      "assignee": "RahulRavi024",
+      "labels": [
+        "owner:rahul",
+        "assessment:portfolio",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Ensure all public metrics use one consistent threshold policy and clearly explain the precision-recall tradeoff.",
+      "acceptance": [
+        "Check final metrics against final_model_summary.json.",
+        "Distinguish calibration values from final evaluation values.",
+        "Explain the two-sided anomaly definition in plain language.",
+        "State that the default policy is human review, not automatic action.",
+        "Record the final approved wording in the issue."
+      ]
+    },
+    {
+      "id": "PM-03",
+      "title": "[PM-03] Complete final report editorial and visual consistency pass",
+      "owner": "mekha",
+      "owner_display": "Mekha Molly Raju",
+      "assignee": null,
+      "labels": [
+        "owner:mekha",
+        "assessment:portfolio",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Make the comprehensive report and its visuals consistent, readable and free of obsolete project references.",
+      "acceptance": [
+        "Check title, research question, metrics and thresholds across the report.",
+        "Check all figures and screenshots are readable and current.",
+        "Run a language and spelling pass without changing reported results.",
+        "Verify links and captions.",
+        "Obtain a second reviewer approval."
+      ]
+    },
+    {
+      "id": "PM-04",
+      "title": "[PM-04] Verify data provenance and reproducibility instructions",
+      "owner": "mert",
+      "owner_display": "Mert Pehlivan",
+      "assignee": "mertpehlivaneee-collab",
+      "labels": [
+        "owner:mert",
+        "assessment:portfolio",
+        "type:verification",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Verify that the repository explains synthetic data provenance, excludes raw data and runs from a clean environment.",
+      "acceptance": [
+        "Verify the pseudonymized 40,000-row sample opens and matches its checksum.",
+        "Confirm no raw archive or full transaction table is tracked.",
+        "Run package verification in a clean extraction.",
+        "Run the automated tests and record the result.",
+        "Document any reproducibility limitation."
+      ]
+    },
+    {
+      "id": "PM-05",
+      "title": "[PM-05] Prepare model-evaluation and leakage walkthrough",
+      "owner": "rahul",
+      "owner_display": "Rahul Ravi",
+      "assignee": "RahulRavi024",
+      "labels": [
+        "owner:rahul",
+        "assessment:portfolio",
+        "type:review",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Create a concise evidence-backed explanation of the model comparison, past-only feature contract and evaluation boundaries.",
+      "acceptance": [
+        "Explain the 64-feature schema and target alignment.",
+        "Summarize LightGBM comparison against the other four models.",
+        "Identify the validation, calibration and locked-test boundaries.",
+        "Explain why customer-relative anomaly risk is not a balance forecast.",
+        "Link the explanation to source artefacts."
+      ]
+    },
+    {
+      "id": "PM-06",
+      "title": "[PM-06] Validate Streamlit demo and final screenshots",
+      "owner": "mekha",
+      "owner_display": "Mekha Molly Raju",
+      "assignee": null,
+      "labels": [
+        "owner:mekha",
+        "assessment:portfolio",
+        "type:verification",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Demonstrate that all dashboard pages work and use the documented precision-first review policy.",
+      "acceptance": [
+        "Open Overview, Risk Queue, Customer Explorer, Model Performance, Batch Scoring and Methodology.",
+        "Verify zero Streamlit exceptions.",
+        "Confirm screenshots show loaded charts and no blank cards.",
+        "Confirm default threshold is 0.5744 and limitations are visible.",
+        "Record demo instructions."
+      ]
+    },
+    {
+      "id": "PM-07",
+      "title": "[PM-07] Collate data-quality evidence and real decision records",
+      "owner": "mert",
+      "owner_display": "Mert Pehlivan",
+      "assignee": "mertpehlivaneee-collab",
+      "labels": [
+        "owner:mert",
+        "assessment:portfolio",
+        "type:evidence",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Make team process evidence visible for data quality, sampling and final scope decisions.",
+      "acceptance": [
+        "Add only real meeting or asynchronous decision records.",
+        "Link decisions to the relevant repository artefacts.",
+        "Record unresolved data limitations and responsible-use constraints.",
+        "Do not invent attendees, dates or contribution history.",
+        "Review the evidence with one teammate."
+      ]
+    },
+    {
+      "id": "PM-08",
+      "title": "[PM-08] Collate experiment log and reviewer feedback",
+      "owner": "rahul",
+      "owner_display": "Rahul Ravi",
+      "assignee": "RahulRavi024",
+      "labels": [
+        "owner:rahul",
+        "assessment:portfolio",
+        "type:evidence",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Show the Create-Observe-Analyze trail for model comparison, selection and review.",
+      "acceptance": [
+        "Link benchmark and final-model evidence.",
+        "Record real reviewer feedback and how it changed the project.",
+        "Distinguish exploratory results from final evaluation.",
+        "Document the human-review policy decision.",
+        "Do not fabricate feedback or dates."
+      ]
+    },
+    {
+      "id": "PM-09",
+      "title": "[PM-09] Maintain Kanban, milestones and real meeting records",
+      "owner": "mekha",
+      "owner_display": "Mekha Molly Raju",
+      "assignee": null,
+      "labels": [
+        "owner:mekha",
+        "assessment:portfolio",
+        "type:evidence",
+        "status:ready"
+      ],
+      "milestone": "Portfolio - 15 Dec 2026",
+      "points": 4,
+      "assessment": "Project portfolio (50%)",
+      "objective": "Keep GitHub process evidence current and coherent through the portfolio deadline.",
+      "acceptance": [
+        "Review open Issues and Milestones.",
+        "Record at least one real meeting or coordination note using the template.",
+        "Link feedback, decisions and completed evidence.",
+        "Keep the Markdown board consistent with GitHub Issues.",
+        "Flag blockers that require human confirmation."
+      ]
+    },
+    {
+      "id": "PM-10",
+      "title": "[PM-10] Author Mert's individual reflective report",
+      "owner": "mert",
+      "owner_display": "Mert Pehlivan",
+      "assignee": "mertpehlivaneee-collab",
+      "labels": [
+        "owner:mert",
+        "assessment:reflection",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Reflective report - 27 Dec 2026",
+      "points": 4,
+      "assessment": "Individual reflective report (10%)",
+      "objective": "Prepare Mert's own reflection on contribution, achievements and challenges.",
+      "acceptance": [
+        "Write in first person and no more than 500 words.",
+        "Cover personal contribution, achievements and challenges.",
+        "Use truthful evidence from the project history.",
+        "Do not copy generated project reports.",
+        "Submit in the required Moodle location."
+      ]
+    },
+    {
+      "id": "PM-11",
+      "title": "[PM-11] Author Rahul's individual reflective report",
+      "owner": "rahul",
+      "owner_display": "Rahul Ravi",
+      "assignee": "RahulRavi024",
+      "labels": [
+        "owner:rahul",
+        "assessment:reflection",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Reflective report - 27 Dec 2026",
+      "points": 4,
+      "assessment": "Individual reflective report (10%)",
+      "objective": "Prepare Rahul's own reflection on contribution, achievements and challenges.",
+      "acceptance": [
+        "Write in first person and no more than 500 words.",
+        "Cover personal contribution, achievements and challenges.",
+        "Use truthful evidence from the project history.",
+        "Do not copy generated project reports.",
+        "Submit in the required Moodle location."
+      ]
+    },
+    {
+      "id": "PM-12",
+      "title": "[PM-12] Author Mekha's individual reflective report",
+      "owner": "mekha",
+      "owner_display": "Mekha Molly Raju",
+      "assignee": null,
+      "labels": [
+        "owner:mekha",
+        "assessment:reflection",
+        "type:documentation",
+        "priority:high",
+        "status:ready"
+      ],
+      "milestone": "Reflective report - 27 Dec 2026",
+      "points": 4,
+      "assessment": "Individual reflective report (10%)",
+      "objective": "Prepare Mekha's own reflection on contribution, achievements and challenges.",
+      "acceptance": [
+        "Write in first person and no more than 500 words.",
+        "Cover personal contribution, achievements and challenges.",
+        "Use truthful evidence from the project history.",
+        "Do not copy generated project reports.",
+        "Submit in the required Moodle location."
+      ]
+    },
+    {
+      "id": "PM-13",
+      "title": "[PM-13] Prepare data, provenance and leakage viva segment",
+      "owner": "mert",
+      "owner_display": "Mert Pehlivan",
+      "assignee": "mertpehlivaneee-collab",
+      "labels": [
+        "owner:mert",
+        "assessment:presentation",
+        "type:review",
+        "status:ready"
+      ],
+      "milestone": "Presentation and viva - date to confirm",
+      "points": 4,
+      "assessment": "Presentation and viva (30%)",
+      "objective": "Prepare Mert's presentation and question-answering segment on data and leakage controls.",
+      "acceptance": [
+        "Explain synthetic data provenance and privacy boundary.",
+        "Explain sampling, weekly structure and past-only predictors.",
+        "Prepare answers to at least three tutor-style questions.",
+        "Rehearse the segment with the team.",
+        "Do not claim real-world validation."
+      ]
+    },
+    {
+      "id": "PM-14",
+      "title": "[PM-14] Prepare model, metrics and error-analysis viva segment",
+      "owner": "rahul",
+      "owner_display": "Rahul Ravi",
+      "assignee": "RahulRavi024",
+      "labels": [
+        "owner:rahul",
+        "assessment:presentation",
+        "type:review",
+        "status:ready"
+      ],
+      "milestone": "Presentation and viva - date to confirm",
+      "points": 4,
+      "assessment": "Presentation and viva (30%)",
+      "objective": "Prepare Rahul's presentation and question-answering segment on model selection and evaluation.",
+      "acceptance": [
+        "Explain model comparison, ROC-AUC and PR-AUC.",
+        "Explain precision, recall and the chosen review threshold.",
+        "Explain limitations and why automation is not approved.",
+        "Prepare answers to at least three tutor-style questions.",
+        "Rehearse the segment with the team."
+      ]
+    },
+    {
+      "id": "PM-15",
+      "title": "[PM-15] Prepare demo, project-management and viva rehearsal",
+      "owner": "mekha",
+      "owner_display": "Mekha Molly Raju",
+      "assignee": null,
+      "labels": [
+        "owner:mekha",
+        "assessment:presentation",
+        "type:review",
+        "status:ready"
+      ],
+      "milestone": "Presentation and viva - date to confirm",
+      "points": 4,
+      "assessment": "Presentation and viva (30%)",
+      "objective": "Prepare the dashboard demonstration and project-management portion of the final viva.",
+      "acceptance": [
+        "Run the dashboard and test the demonstration path.",
+        "Prepare a backup using screenshots if live execution fails.",
+        "Explain Data Driven Scrum, milestones and team coordination.",
+        "Prepare answers to at least three tutor-style questions.",
+        "Coordinate one full team rehearsal."
+      ]
+    }
+  ]
+}

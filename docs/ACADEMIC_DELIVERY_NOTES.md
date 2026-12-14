@@ -1,5 +1,10 @@
 # Academic Delivery Notes
 
+See the [final delivery plan](project_management/final_delivery_plan.md),
+[contribution record](project_management/team_contributions.md) and
+[Kanban board](project_management/final_delivery_board.md) for the balanced
+remaining task allocation and GitHub process evidence.
+
 ## Technical project status
 
 The repository contains the final CashFlowAI personal cash-flow anomaly

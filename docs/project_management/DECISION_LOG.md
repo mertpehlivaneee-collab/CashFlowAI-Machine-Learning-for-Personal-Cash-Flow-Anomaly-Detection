@@ -12,6 +12,8 @@ artefacts are recorded. Historical decision dates are not invented.
 | D-005 | Use the precision-first threshold as a human-review policy rather than automatic financial action | `03_Results/final_model_summary.json` operating policy; `01_Application/app.py` | Verified technical policy |
 | D-006 | Keep `main` limited to runnable technical essentials and publish lean release v2.1 | Main commit `3390425`; release `v2.1-lean-anomaly-detection` | Verified 2026-12-14 in GitHub release metadata |
 | D-007 | Organise project management with GitHub Project 1, preserved assessment milestones, proposal-aligned WP labels/fields and a review branch | GitHub Project 1; issue alignment sections; project-management pull request | Implemented 2026-12-23 |
+| D-008 | Merge project-management alignment and publish the project board after confirming no confidential information | Pull request #16; merge commit `d3d1351`; public Project 1 HTTP 200 | Executed 2026-12-23 |
+| D-009 | Close no issue without complete verified acceptance evidence | Final 15-issue audit in the implementation report; all issues remain open | Executed 2026-12-23 |
 
 ## Decision-record rule
 

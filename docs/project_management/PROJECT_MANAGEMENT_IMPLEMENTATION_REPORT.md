@@ -33,11 +33,16 @@
 | Added work-package labels | `wp:WP1` to `wp:WP5` and `wp:cross-cutting` created and attached | COMPLETED AND VERIFIED |
 | Added proposal WP milestones | Five WP milestones created with week ranges and no invented calendar due dates | COMPLETED AND VERIFIED |
 | Preserved existing assessment milestones | Existing milestones, due dates and issue associations retained | COMPLETED AND VERIFIED |
-| Added verified collaborator | `@RahulRavi024` added to the private project as Writer | COMPLETED AND VERIFIED |
-| Created project-management documentation | `docs/project_management/` on review branch | COMPLETED PENDING PR REVIEW |
+| Added verified collaborator | `@RahulRavi024` added to the project as Writer | COMPLETED AND VERIFIED |
+| Created project-management documentation | `docs/project_management/` accessible from `main` | COMPLETED AND VERIFIED |
 | Added repeatable board synchronizer | `scripts/sync_project_board.py` regenerates the Markdown Kanban snapshot | COMPLETED AND VERIFIED |
 | Created dedicated branch | `docs/project-management-alignment` | COMPLETED AND VERIFIED |
-| Opened pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16 | COMPLETED AND VERIFIED |
+| Opened and merged pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16; merge commit `d3d1351` | COMPLETED AND VERIFIED |
+| Checked board for confidential information | No local paths, tokens, passwords, emails, raw archives or customer identifiers found | COMPLETED AND VERIFIED |
+| Published project board | Public visibility authorised; public URL returned HTTP 200 | COMPLETED AND VERIFIED |
+| Audited all 15 issues against evidence | No issue marked Done; unverified tasks left open | COMPLETED AND VERIFIED |
+| Added main README navigation | Project-management guide and live board links added to `README.md` | COMPLETED AND VERIFIED |
+| Verified technical package on merged `main` | `verify_package.py` PASS; automated tests 4/4 PASS | COMPLETED AND VERIFIED |
 
 ## 3. Created or updated project-management artefacts
 
@@ -67,11 +72,12 @@ https://github.com/users/mertpehlivaneee-collab/projects/1
 - Linked repository:
   `mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection`
 - Owner: Mert Pehlivan
-- Visibility: private (GitHub default; not changed without authorisation)
+- Visibility: public after sensitive-information scan and explicit owner authorisation
 - Views: `Kanban Board`, `Task Backlog`
 - Items: 15 existing issues
-- Current status distribution: 9 Todo, 6 Backlog, 0 In Progress, 0 In Review,
-  0 Done, 0 Blocked
+- Current status distribution: 6 Backlog, 4 Todo, 5 Blocked, 0 In Progress,
+  0 In Review, 0 Done
+- Public access check: HTTP 200
 
 No issue is marked Done solely because the technical project exists.
 
@@ -95,12 +101,17 @@ No issue is marked Done solely because the technical project exists.
 ## 6. Branch, commit and pull request
 
 - Branch: `docs/project-management-alignment`
-- Implementation commit:
+- Implementation commits:
   `ff22ea2230af83f65a58c401cdb795d4a95872d4`
+  and `f07dbc23c8f552ea949258040fd862a487eb4f42`
 - Pull request:
   https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16
+- Pull request state: `MERGED`
+- Merge commit: `d3d1351bcecfce4f45fabdc110670e3713c652c2`
 - Reviewer requested: `@RahulRavi024` (verified teammate GitHub account)
-- Pull request status: must remain open for genuine human review; no self-approval
+- No peer approval was fabricated. Repository rules did not require mandatory
+  review, so the authorised integration used a normal merge without bypassing
+  branch protection.
 
 ## 7. Verified completed activities
 
@@ -112,28 +123,32 @@ No issue is marked Done solely because the technical project exists.
 - Existing assessment milestones preserved.
 - WP labels and WP milestones created.
 - Rahul Ravi added through the verified GitHub account.
-- Markdown board generated from live project data.
-- Project-management documentation prepared on a non-main branch.
+- Markdown board generated from live project data and synchronized after the
+  final issue-status audit.
+- Project-management documentation merged and accessible from `main`.
 - Technical application, model, data, results and tests were not modified.
+- Board sensitivity scan found no confidential information.
+- GitHub Project 1 made public and verified with HTTP 200.
+- Main README contains project-management and live board navigation links.
+- Package verification and all 4 automated tests pass on merged `main`.
 
 ## 8. Activities awaiting human confirmation or review
 
 | Activity | Status | Reason |
 | --- | --- | --- |
-| Pull-request review by a genuine teammate | REQUIRES HUMAN CONFIRMATION | No verified reviewer action has occurred |
+| Genuine teammate review evidence | REQUIRES HUMAN CONFIRMATION | No reviewer action occurred; no peer approval is claimed |
 | Mekha GitHub username and project access | BLOCKED | Verified username not supplied |
 | Real meeting minutes and retrospective entries | REQUIRES HUMAN CONFIRMATION | No real meeting records were supplied |
 | Real tutor or teammate feedback | REQUIRES HUMAN CONFIRMATION | No feedback record was supplied |
 | Individual reflective reports | REQUIRES HUMAN CONFIRMATION | Must be student-authored |
 | Viva rehearsal | REQUIRES HUMAN CONFIRMATION | Must be performed by the team |
 | Contribution percentages | REQUIRES HUMAN CONFIRMATION | Workload points are planned values, not verified historical percentages |
-| Board visibility for external academic review | BLOCKED | Board is private; visibility was not changed without authorisation |
+| Board public visibility | COMPLETED AND VERIFIED | Public visibility authorised and verified |
 
 ## 9. Permission-related blockers
 
 - Mekha Molly Raju has no verified GitHub username in the supplied artefacts.
-- GitHub Project 1 remains private. Mert is owner and Rahul has Writer access.
-  Public visibility would require explicit owner authorisation.
+- GitHub Project 1 is public. Mert is owner and Rahul has Writer access.
 - The current authenticated account has the `project` scope after device
   authorisation; no token or credential is stored in the repository.
 
@@ -154,8 +169,8 @@ No issue is marked Done solely because the technical project exists.
 5. WP1 planning deliverables are represented by the proposal, WP1 milestone,
    risk register, decision records and issue #9 for ongoing governance. No
    artificial completed issue was created.
-6. The project board is private while the repository is public. Changing
-   visibility requires human authorisation.
+6. Resolved: Project 1 is public after a clean sensitivity scan and explicit
+   owner authorisation. No confidential content was identified.
 
 ## 11. Recommended proposal corrections
 
@@ -170,17 +185,43 @@ The following optional clarifications would improve governance:
   an apparent year inconsistency.
 - Record actual meeting/review evidence as it occurs rather than retroactively
   inventing dates.
-- Confirm Mekha's GitHub username if she is expected to access the private
-  project board directly.
+- Confirm Mekha's GitHub username if direct issue assignment and project
+  collaborator access are required.
 
 The attached proposal was not modified.
 
 ## 12. Technical preservation confirmation
 
-This task adds project-management documentation and a board synchronizer only.
-It does not modify the trained model, feature schema, dataset sample,
-application, evaluation results, tests, reproduction scripts or locked test
-state.
+The final merged `main` adds project-management documentation, one board
+synchronizer and README navigation only. It does not modify the trained model,
+feature schema, dataset sample, application, evaluation results, tests,
+reproduction scripts or locked test state.
 
-All technical files remain on the unchanged `main` commit until the
-project-management pull request is reviewed.
+Verification on merged `main`:
+
+- `06_Validation/verify_package.py`: PASS
+- `unittest discover -s tests -v`: 4/4 PASS
+- Technical-file diff across PR #16: none
+
+## 13. Final issue evidence audit
+
+All 15 GitHub Issues remain open. No task was marked Done because each retains
+at least one unverified acceptance criterion or human-review requirement.
+
+| Issue | Project status | Evidence review result |
+| --- | --- | --- |
+| #1 Team metadata and homepage | Blocked | Moodle team number, Mekha username and teammate review are unverified |
+| #2 Metrics and limitations narrative | Todo | Technical evidence is available; approved wording has not been recorded as reviewed |
+| #3 Report editorial/visual pass | Blocked | External report is outside lean `main`; second reviewer approval is unavailable |
+| #4 Data provenance and reproducibility | Todo | Sample, verification and 4/4 tests pass; genuine teammate review is absent |
+| #5 Model-evaluation and leakage walkthrough | Todo | Model/evaluation evidence exists; walkthrough review is not recorded |
+| #6 Streamlit demo and screenshots | Todo | Automated smoke test passes; human walkthrough and screenshot confirmation are absent |
+| #7 Data-quality evidence and real decisions | Blocked | Real meeting or asynchronous process records and teammate review are absent |
+| #8 Experiment log and reviewer feedback | Blocked | Technical experiment evidence exists; real reviewer feedback is absent |
+| #9 Kanban, milestones and meeting records | Blocked | Board and milestones are aligned; a real meeting or coordination record is absent |
+| #10 Mert reflective report | Backlog | No student-authored reflection is present |
+| #11 Rahul reflective report | Backlog | No student-authored reflection is present |
+| #12 Mekha reflective report | Backlog | No student-authored reflection is present |
+| #13 Data/provenance viva segment | Backlog | No rehearsal or prepared viva evidence is recorded |
+| #14 Model/metrics viva segment | Backlog | No rehearsal or prepared viva evidence is recorded |
+| #15 Demo/project-management viva rehearsal | Backlog | No full team rehearsal is recorded |

@@ -42,12 +42,13 @@ because no verified GitHub username is available.
 ## Board access
 
 - Project owner: Mert Pehlivan.
-- Rahul Ravi: added to the private project as a Writer using the verified
+- Rahul Ravi: added to the project as a Writer using the verified
   GitHub account `@RahulRavi024`.
 - Mekha Molly Raju: access cannot be granted until a verified GitHub username
   is confirmed.
-- Project visibility was not changed from GitHub's default private setting.
-  Changing it to public for academic review requires owner confirmation.
+- Project visibility: public after explicit owner authorisation and a
+  sensitive-information scan. The public project URL returned HTTP 200 during
+  final verification.
 
 ## Shared responsibilities
 

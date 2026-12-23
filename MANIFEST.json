@@ -1,5 +1,5 @@
 {
-  "file_count": 24,
+  "file_count": 37,
   "files": [
     {
       "path": ".gitattributes",
@@ -98,8 +98,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6c4276d997c57476a1b47b51078ce9c26d34d467724fd8732b08e101c49c64b8",
-      "size_bytes": 3342
+      "sha256": "5a7db4573fb940dcd5c85dbeabba19a53031450344d1c9b5623a09a0d002e758",
+      "size_bytes": 3533
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -112,9 +112,74 @@
       "size_bytes": 1785
     },
     {
+      "path": "docs/project_management/DECISION_LOG.md",
+      "sha256": "381d27e55ad82e2e58b3e6cc0f3a23e7ba23ec967267f279b82dbe2c6a20472d",
+      "size_bytes": 2646
+    },
+    {
+      "path": "docs/project_management/EVIDENCE_INDEX.md",
+      "sha256": "77cec4846eef7d7ab4b926ae346417a14f379da62e8ab39c5e48b41e76831f14",
+      "size_bytes": 3642
+    },
+    {
+      "path": "docs/project_management/EXPERIMENT_LOG.md",
+      "sha256": "791e2629ea5233aa9b246601379d45b9c851ab32b6ac29ed2a675d4c253e7ccb",
+      "size_bytes": 2225
+    },
+    {
+      "path": "docs/project_management/KANBAN_BOARD.md",
+      "sha256": "a6b22d8f2ff116d516d370e11951f4adbdaaaaf5e93707fb626fcd9e9c6f279b",
+      "size_bytes": 5114
+    },
+    {
+      "path": "docs/project_management/MEETING_LOG.md",
+      "sha256": "fe216cdee1c232cb752e853f3fc1b2c270a1c7b3ae56335dc62d34336a1347cf",
+      "size_bytes": 1570
+    },
+    {
+      "path": "docs/project_management/MILESTONES.md",
+      "sha256": "b89f951c836f5411f3c6e6a62730c03dbff0ac06ff161a7189dd89e977faa3bd",
+      "size_bytes": 2368
+    },
+    {
+      "path": "docs/project_management/PROJECT_MANAGEMENT_IMPLEMENTATION_REPORT.md",
+      "sha256": "c2c4fd5ef1a08cffd72a5aaf97aa2d90c1ab21634fb415f61f44ef2c3a41e1f2",
+      "size_bytes": 14350
+    },
+    {
+      "path": "docs/project_management/README.md",
+      "sha256": "4fe773538e1e516c1b6bf2e64f9ae78ce795ff36ba755a4b6f815aa7ea236432",
+      "size_bytes": 3869
+    },
+    {
+      "path": "docs/project_management/REVIEW_LOG.md",
+      "sha256": "10c88467748c09c3de48cc0ca1e9406decb407a12dbb9dcaf2305d6787c55bec",
+      "size_bytes": 1217
+    },
+    {
+      "path": "docs/project_management/RISK_REGISTER.md",
+      "sha256": "02daf56e2daaabb3b4ea110797e358815b1c34c8d6e0a48dd8ceb32d16f5de90",
+      "size_bytes": 3142
+    },
+    {
+      "path": "docs/project_management/TEAM_RESPONSIBILITIES.md",
+      "sha256": "7cff162ea7dd9824406d5c267e600b2fb0bbdf480537373d08a3fb91134a24cb",
+      "size_bytes": 2219
+    },
+    {
+      "path": "docs/project_management/WORK_PACKAGES.md",
+      "sha256": "0c21eb327e2a4f4a4bbb20e96e0d5a861a21ef316e35d5fe4418375006bae643",
+      "size_bytes": 2756
+    },
+    {
       "path": "requirements.txt",
       "sha256": "67f184a6ef2dc2f446c5832c85a9ea54019aa0ba481eb2ba8055b97012be2a54",
       "size_bytes": 176
+    },
+    {
+      "path": "scripts/sync_project_board.py",
+      "sha256": "2c8a33cd781dab3920fae79b5df576c0c8468e825441e518d610e0831f8fb0d1",
+      "size_bytes": 4980
     },
     {
       "path": "tests/test_package.py",
@@ -122,7 +187,7 @@
       "size_bytes": 3923
     }
   ],
-  "package": "cashflowai-anomaly-update-20261214",
+  "package": "cashflowai-pm-alignment-20261223",
   "schema_version": "1.0",
-  "total_size_bytes": 6473309
+  "total_size_bytes": 6523598
 }

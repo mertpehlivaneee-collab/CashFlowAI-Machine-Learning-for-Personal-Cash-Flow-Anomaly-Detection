@@ -10,6 +10,11 @@ This repository intentionally contains only runnable source code, dependencies,
 model artefacts, a bounded pseudonymized sample, evaluation metadata,
 verification code and tests.
 
+## Project management
+
+- [Project management guide and evidence](docs/project_management/README.md)
+- [Live GitHub Project board](https://github.com/users/mertpehlivaneee-collab/projects/1)
+
 ## Research question
 
 How accurately can machine-learning models identify whether an individual bank

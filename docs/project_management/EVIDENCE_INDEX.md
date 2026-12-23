@@ -23,12 +23,12 @@
 
 | Evidence | Location | Current status |
 | --- | --- | --- |
-| Live Kanban board | https://github.com/users/mertpehlivaneee-collab/projects/1 | COMPLETED AND VERIFIED |
+| Public live Kanban board | https://github.com/users/mertpehlivaneee-collab/projects/1 | COMPLETED AND VERIFIED |
 | Existing issue backlog | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues | UPDATED AND VERIFIED |
 | Existing assessment milestones | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/milestones | PRESERVED |
 | Proposal work-package milestones | GitHub Milestones list | CREATED AND VERIFIED |
-| Project-management documentation | `docs/project_management/` on the review branch | COMPLETED PENDING PR REVIEW |
-| Project-management pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16 | OPEN FOR HUMAN REVIEW |
+| Project-management documentation | `docs/project_management/` on `main` | COMPLETED AND VERIFIED |
+| Project-management pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16 | MERGED |
 
 ## Evidence awaiting human confirmation
 

@@ -15,7 +15,7 @@ repository evidence. No historical risk-review date is invented.
 | R08 | Confusing model output with financial advice or account balance | Medium / High | Responsible-use and limitation statements; anomaly is not fraud, distress or balance | All members | Controlled in documentation; users still require guidance |
 | R09 | Missing or unverified process evidence | Medium / High | GitHub Project, issues, milestones, evidence index and review templates | Mekha Molly Raju | Partially mitigated; real meeting and peer-review records remain missing |
 | R10 | Unverified team access or identity | Medium / High | Assign only verified GitHub accounts; retain planned owner labels | Mert Pehlivan | Rahul access verified; Mekha GitHub username remains unconfirmed |
-| R11 | Project visibility blocks academic review | Medium / Medium | Linked GitHub Project and repository links recorded in documentation | Mert Pehlivan | Open; board remains private because visibility was not changed without authorisation |
+| R11 | Project visibility blocks academic review | Medium / Medium | Linked GitHub Project and repository links recorded in documentation | Mert Pehlivan | Closed on 2026-12-23: sensitive scan clean, owner authorised public visibility, public URL verified |
 | R12 | Fabricated collaboration evidence | High / High | Explicit no-fabrication rule; templates only for missing records | All members | Controlled |
 
 ## Review rule

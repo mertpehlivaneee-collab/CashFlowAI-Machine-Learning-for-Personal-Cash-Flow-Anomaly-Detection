@@ -37,7 +37,7 @@
 | Created project-management documentation | `docs/project_management/` on review branch | COMPLETED PENDING PR REVIEW |
 | Added repeatable board synchronizer | `scripts/sync_project_board.py` regenerates the Markdown Kanban snapshot | COMPLETED AND VERIFIED |
 | Created dedicated branch | `docs/project-management-alignment` | COMPLETED AND VERIFIED |
-| Opened pull request | Pending final link update | PARTIALLY COMPLETED |
+| Opened pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16 | COMPLETED AND VERIFIED |
 
 ## 3. Created or updated project-management artefacts
 
@@ -95,8 +95,11 @@ No issue is marked Done solely because the technical project exists.
 ## 6. Branch, commit and pull request
 
 - Branch: `docs/project-management-alignment`
-- Implementation commit: to be recorded after the first push
-- Pull request: to be recorded after creation
+- Implementation commit:
+  `ff22ea2230af83f65a58c401cdb795d4a95872d4`
+- Pull request:
+  https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16
+- Reviewer requested: `@RahulRavi024` (verified teammate GitHub account)
 - Pull request status: must remain open for genuine human review; no self-approval
 
 ## 7. Verified completed activities

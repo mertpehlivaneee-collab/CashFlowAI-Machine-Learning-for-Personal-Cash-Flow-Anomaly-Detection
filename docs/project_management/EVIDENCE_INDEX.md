@@ -28,7 +28,7 @@
 | Existing assessment milestones | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/milestones | PRESERVED |
 | Proposal work-package milestones | GitHub Milestones list | CREATED AND VERIFIED |
 | Project-management documentation | `docs/project_management/` on the review branch | COMPLETED PENDING PR REVIEW |
-| Project-management pull request | Pull request from `docs/project-management-alignment` | OPEN FOR HUMAN REVIEW |
+| Project-management pull request | https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/pull/16 | OPEN FOR HUMAN REVIEW |
 
 ## Evidence awaiting human confirmation
 

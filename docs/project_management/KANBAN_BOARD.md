@@ -40,7 +40,7 @@ no issue has that status; completion is never inferred.
 | [#6](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues/6) | [PM-06] Validate Streamlit demo and final screenshots | Mekha Molly Raju | WP5 | Weeks 7-9 | 4 | Portfolio - 15 Dec 2026 |
 | [#7](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues/7) | [PM-07] Collate data-quality evidence and real decision records | Mert Pehlivan | WP2 | Weeks 2-4 | 4 | Portfolio - 15 Dec 2026 |
 | [#8](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues/8) | [PM-08] Collate experiment log and reviewer feedback | Rahul Ravi | WP3 | Weeks 4-6 | 4 | Portfolio - 15 Dec 2026 |
-| [#9](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues/9) | [PM-09] Maintain Kanban, milestones and real meeting records | Mekha Molly Raju | WP5 | Weeks 7-9 | 4 | Portfolio - 15 Dec 2026 |
+| [#9](https://github.com/mertpehlivaneee-collab/CashFlowAI-Machine-Learning-for-Personal-Cash-Flow-Anomaly-Detection/issues/9) | [PM-09] Maintain Kanban, milestones and real meeting records | Mekha Molly Raju | WP1 | Weeks 1-2; ongoing governance | 4 | Portfolio - 15 Dec 2026 |
 
 ## In Progress (0)
 

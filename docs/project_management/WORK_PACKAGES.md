@@ -4,11 +4,11 @@ Source: `CashFlowAI_Updated_Project_Proposal.docx`, section 6.
 
 | Work package | Proposal schedule | Lead / support | Required output | Linked GitHub issues | Evidence status |
 | --- | --- | --- | --- | --- | --- |
-| WP1 - Research, dataset access, risk assessment and research design | Weeks 1-2 | All team members | Project plan and documented data decision | No standalone open issue; covered by proposal and risk/decision records | Proposal and risk/decision documentation present; real historical review dates not supplied |
+| WP1 - Research, dataset access, risk assessment and research design | Weeks 1-2 | All team members | Project plan and documented data decision | #9 (ongoing governance); covered by proposal and risk/decision records | Proposal and risk/decision documentation present; real historical review dates not supplied |
 | WP2 - Data preparation, aggregation and feature engineering | Weeks 2-4 | Mert Pehlivan | Reproducible audited data pipeline and model-ready dataset | #4, #7, #13 | Technical sample, schema, validation and reproduction files present |
 | WP3 - Classification modelling and model comparison | Weeks 4-6 | Rahul Ravi | Versioned experiments and model comparison | #8 | Benchmark code and model-selection metrics present |
 | WP4 - Chronological evaluation, leakage checks, calibration and selection | Weeks 6-8 | Mert Pehlivan and Rahul Ravi | Comparison report, calibration and model selection | #2, #5, #14 | Final summary, calibration and reproduction evidence present |
-| WP5 - Dashboard, testing, documentation, portfolio and presentation | Weeks 7-9 | Mekha Molly Raju | Dashboard, tests, README, portfolio evidence and presentation rehearsal | #1, #3, #6, #9, #15 | Application, tests and README present; external report and rehearsal evidence require human confirmation |
+| WP5 - Dashboard, testing, documentation, portfolio and presentation | Weeks 7-9 | Mekha Molly Raju | Dashboard, tests, README, portfolio evidence and presentation rehearsal | #1, #3, #6, #15 | Application, tests and README present; external report and rehearsal evidence require human confirmation |
 
 ## GitHub representation
 

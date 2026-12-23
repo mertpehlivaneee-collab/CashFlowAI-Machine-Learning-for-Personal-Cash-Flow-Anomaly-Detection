@@ -151,9 +151,9 @@ No issue is marked Done solely because the technical project exists.
 4. Report, presentation and image artefacts are intentionally absent from the
    lean technical `main` branch. Their editorial and rehearsal review cannot be
    verified from GitHub.
-5. WP1 has no standalone open issue; it is represented by the proposal, WP1
-   milestone, risk register and decision records. No artificial completed
-   issue was created.
+5. WP1 planning deliverables are represented by the proposal, WP1 milestone,
+   risk register, decision records and issue #9 for ongoing governance. No
+   artificial completed issue was created.
 6. The project board is private while the repository is public. Changing
    visibility requires human authorisation.
 
